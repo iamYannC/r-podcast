@@ -971,3 +971,4 @@
 [fetch-new-episode 2026-12-17] No new episodes detected. 
 [snapshot-cleanup 2026-12-17] Nothing to clean. Snapshots found: 3 
 [export-cleanup 2026-12-17] Nothing to remove. 
+[fetch-new-episode 2026-12-18] No new episodes detected. 
