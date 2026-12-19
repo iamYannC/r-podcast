@@ -974,3 +974,5 @@
 [fetch-new-episode 2026-12-18] No new episodes detected. 
 [export-cleanup 2026-12-18] Nothing to remove. 
 [snapshot-cleanup 2026-12-18] Nothing to clean. Snapshots found: 3 
+[fetch-new-episode 2026-12-19] Archived previous latest snapshot: outputs/snapshots/snapshot_2026-12-19_015723.rds 
+[fetch-new-episode 2026-12-19] Updated snapshot written: outputs/snapshots/snapshot_latest.rds 
